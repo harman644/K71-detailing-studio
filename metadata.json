@@ -1,0 +1,6 @@
+{
+  "name": "K71 Detailing Studio Ropar",
+  "description": "Premium car and bike detailing studio in Ropar (Rupnagar), Punjab. Ceramic coating, graphene coating, paint protection film (PPF), interior dry cleaning, and premium wash.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
